@@ -1,9 +1,11 @@
 # toolboxx
 This repository includes scripts I use for my homework to make it easy, faster and automatic. You can find every type of script, automatizations or CLI tools. To contribute to this repository, follow these rules
-1. The script can't contain malicius malware, viurs, keylogger, backdoors or any type of exploit, the script will be **inmediately removed** and the **contributor will be banned**
+1. The script can't contain malicius malware, viurs, keylogger, backdoors or any type of exploit, the script will be **inmediately rehttps://github.com/rojasjohel69-ai/toolboxx/tree/mainmoved** and the **contributor will be banned**
 2. The scripts provided **as-in**, use them at your own risk
 3. Every script you upload, must have a short description of what it does and how to use it
 4. (Recomendation) Include a --help or -h flag to print the usage
+5. Accepted: PowerShell, Bash, Python, PHP, QML, JavaScript, TypeScript, Lua, Ruby, 
+6. QML widgets has to include a description and properties
 
 **SRUCTURE**:
 
