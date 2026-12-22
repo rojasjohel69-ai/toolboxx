@@ -51,4 +51,12 @@ $ deactivate #To desactuvate the enviroment
 ```bash
 ./auxiliar.sh --organice
 ./auxiliar.sh --organice --apply
+```
 
+### gen_hash.sh
+**What it does**: Create a random password using the wordlists of SecLists
+The purpose of this script is to practice Password Cracking with wordlists, masks and rules
+**Usage**:
+```bash
+./gen_hash.sh
+```
